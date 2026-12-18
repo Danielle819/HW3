@@ -182,16 +182,4 @@ public class Polynomial {
 		return str;
 	}
 
-	public static void main(String[] args){
-		Polynomial p = new Polynomial(new double[]{1.0,0});
-		Polynomial p1 = new Polynomial();
-		Polynomial p2 = new Polynomial(new double[]{6.0, -5.0, 1.0});
-		System.out.println(p);
-		System.out.println(p1);
-		System.out.println(p2);
-		System.out.println(p2.getFirstDerivation());
-		System.out.println(p2.getFirstDerivation().getFirstDerivation());
-		System.out.println(p2.isExtrema(2.5));
-
-	}
 }
