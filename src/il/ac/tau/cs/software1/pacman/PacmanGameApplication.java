@@ -31,11 +31,12 @@ public class PacmanGameApplication implements IGameLogic {
 		objects = PacmanSceneReader.readScene("resources/scenes/second.txt");
 		
 		// Try it (after Question 13): replace this loop by a single call to GameObjects.findAll
-		for (PacmanGameObject obj : objects)
-			if (obj instanceof PacmanPlayer) {
-				player = (PacmanPlayer)obj;
-				break;
-			}
+		player = (PacmanPlayer)GameObjects.findAll(objects, PacmanPlayer.class).get(0);
+		// for (PacmanGameObject obj : objects)
+		// 	if (obj instanceof PacmanPlayer) {
+		// 		player = (PacmanPlayer)obj;
+		// 		break;
+		// 	}
 	}
 	
 	public void handleInput(EInputType input) {
