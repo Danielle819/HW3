@@ -46,40 +46,4 @@ public class CollectionsExercise {
 		return sorted;
 	}
 
-	public static void main(String[] args){
-		// List<Map<Character, Set<String>>> lst = new ArrayList<Map<Character,Set<String>>>() ;
-		// HashMap<Character, Set<String>> map1 = 	new HashMap<Character, Set<String>>() ;
-		// Set<String> s11 = new HashSet<String>(Set.of("1", "2", "3"));
-		// map1.put('a', s11);
-		// Set<String> s12 = new HashSet<String>(Set.of("5", "4", "3"));
-		// map1.put('b', s12);
-		// Set<String> s13 = new HashSet<String>(Set.of("5", "6", "7"));
-		// map1.put('c', s13);
-		// HashMap<Character, Set<String>> map2 = 	new HashMap<Character, Set<String>>() ;
-		// Set<String> s21 = new HashSet<String>(Set.of("1", "5"));
-		// map2.put('a', s21);
-		// Set<String> s22 = new HashSet<String>(Set.of("5", "6", "7"));
-		// map2.put('b', s22);
-		// Set<String> s23 = new HashSet<String>(Set.of("8", "6", "9"));
-		// map2.put('c', s23);
-		// HashMap<Character, Set<String>> map3 = 	new HashMap<Character, Set<String>>() ;
-		// Set<String> s31 = new HashSet<String>(Set.of("1", "2", "4"));
-		// map3.put('a', s31);
-		// Set<String> s32 = new HashSet<String>(Set.of("5", "3", "7"));
-		// map3.put('b', s32);
-		// Set<String> s33 = new HashSet<String>(Set.of("8" ));
-		// map3.put('c', s33);
-		// lst.add(map1);
-		// lst.add(map2);
-		// lst.add(map3);
-		// Map<Character, Integer> map = processDicts(lst);
-		// System.out.println(map);
-
-		List<Integer> lst = List.of(1,2,3,10,14);
-		List<Integer> weirdsort = weirdSort(lst, 7);
-		System.out.println(weirdsort);
-
-
-	}
-
 }
